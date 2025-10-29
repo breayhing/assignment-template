@@ -1,0 +1,55 @@
+# LaTeX 中间文件和输出文件
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.idx
+*.ind
+*.ilg
+*.glo
+*.gls
+*.glg
+*.ist
+*.acn
+*.acr
+*.alg
+*.glsdefs
+*.nav
+*.snm
+*.vrb
+*.figlist
+*.makefile
+*.figlist
+*.fls
+*.fdb_latexmk
+
+# LaTeX 编译产生的缓存文件夹
+_minted-*/
+auto/
+
+# macOS 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class

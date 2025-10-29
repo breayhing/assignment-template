@@ -1,0 +1,75 @@
+{
+    "files.exclude": {
+        // LaTeX 中间文件
+        "**/*.aux": true,
+        "**/*.bbl": true,
+        "**/*.bcf": true,
+        "**/*.blg": true,
+        "**/*.fdb_latexmk": true,
+        "**/*.fls": true,
+        "**/*.log": true,
+        "**/*.out": true,
+        "**/*.run.xml": true,
+        "**/*.synctex.gz": true,
+        "**/*.toc": true,
+        "**/*.lof": true,
+        "**/*.lot": true,
+        "**/*.idx": true,
+        "**/*.ind": true,
+        "**/*.ilg": true,
+        "**/*.glo": true,
+        "**/*.gls": true,
+        "**/*.glg": true,
+        "**/*.ist": true,
+        "**/*.acn": true,
+        "**/*.acr": true,
+        "**/*.alg": true,
+        "**/*.glsdefs": true,
+        "**/*.nav": true,
+        "**/*.snm": true,
+        "**/*.vrb": true,
+        "**/*.figlist": true,
+        "**/*.makefile": true,
+        
+        // LaTeX 缓存文件夹
+        "_minted-*": true,
+        "auto": true,
+        
+        // macOS 系统文件
+        "**/.DS_Store": true,
+        "**/._*": true,
+        "**/.Spotlight-V100": true,
+        "**/.Trashes": true,
+        
+        // Jupyter Notebook 检查点
+        "**/.ipynb_checkpoints": true,
+        
+        // Python 缓存文件
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    },
+    
+    // 可选：在搜索中也排除这些文件
+    "search.exclude": {
+        "**/*.aux": true,
+        "**/*.fdb_latexmk": true,
+        "**/*.fls": true,
+        "**/*.log": true,
+        "**/*.out": true,
+        "**/*.synctex.gz": true,
+        "**/.ipynb_checkpoints": true,
+        "**/__pycache__": true
+    },
+    
+    // 可选：在文件监视中排除这些文件（提高性能）
+    "files.watcherExclude": {
+        "**/*.aux": true,
+        "**/*.fdb_latexmk": true,
+        "**/*.fls": true,
+        "**/*.log": true,
+        "**/*.out": true,
+        "**/*.synctex.gz": true,
+        "**/.ipynb_checkpoints/**": true,
+        "**/__pycache__/**": true
+    }
+}
